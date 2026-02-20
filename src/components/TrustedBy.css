@@ -1,0 +1,146 @@
+.trusted-by {
+  padding: 5rem 2rem;
+  background: var(--bg-muted);
+}
+
+.trusted-title {
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+  font-weight: 700;
+  color: var(--cs-navy);
+  text-align: center;
+  margin: 0 0 2rem;
+}
+
+.trusted-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.trusted-logo {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.case-studies {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 3rem;
+}
+
+.case-card {
+  padding: 1.75rem;
+  background: var(--cs-white);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 12px rgba(0, 32, 78, 0.04);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.case-card:hover {
+  border-color: var(--cs-blue);
+  box-shadow: 0 8px 24px rgba(0, 104, 229, 0.1);
+}
+
+.case-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cs-blue);
+  margin-bottom: 0.75rem;
+}
+
+.case-quote {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 0 1rem;
+}
+
+.case-author {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.case-author strong {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.case-author span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.case-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--cs-blue);
+  text-decoration: none;
+}
+
+.case-link:hover {
+  text-decoration: underline;
+}
+
+.stats-wrapper {
+  background: linear-gradient(135deg, var(--cs-navy) 0%, #001a3d 100%);
+  margin: 3rem -2rem 0;
+  padding: 4rem 2rem;
+  border-radius: 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+
+.stat-icon {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--cs-white);
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 768px) {
+  .case-studies {
+    grid-template-columns: 1fr;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
